@@ -41,7 +41,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Sophos | Most roles | Remote-first, some teams hybrid | [Careers](https://www.sophos.com/en-us/careers) | [Link!](https://www.sophos.com/en-us/careers) |?|
 | Dow Jones |  On a case by case basis| ? | [Link!](https://malicious.link/post/2019/2019-bhdcbslv-hiring-list/) | [Link!](https://dowjones.jobs/) |?|
 | Doyensec | Application Security Engineer | Full remote | [Link!](https://www.careers-page.com/doyensec-llc) | [Link!](https://www.careers-page.com/doyensec-llc) |?|
-| DNSFilter | All | Full remote (mainly in US) | [DNSFilter Careers](https://www.dnsfilter.com/careers) | [Openings](https://apply.workable.com/dnsfilter/) |?|
+| DNSFilter | All | Hybrid and global; remote, hybrid, or in office | [DNSFilter Careers](https://www.dnsfilter.com/careers) | [Openings](https://apply.workable.com/dnsfilter/) |?|
 | Dragos | Some| US remote | [Link!](https://www.dragos.com/careers/) | [Link!](https://www.dragos.com/careers/) |?|
 | Elastic | Some roles| Full remote | [Link!](https://www.elastic.co/careers) | [Link!](https://www.elastic.co/careers) |?|
 | Meta | Security | See posting | [Careers](https://www.metacareers.com/) | [Link!](https://www.metacareers.com/) |?|
