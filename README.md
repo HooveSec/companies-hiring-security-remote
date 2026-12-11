@@ -97,7 +97,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Expel | Detection and response | Remote | [Careers](https://expel.com/about/careers/) | [Link!](https://expel.com/about/careers/) |?|
 | GreyNoise | Threat research | Full remote within the US | [Careers](https://www.greynoise.io/careers) | [Link!](https://www.greynoise.io/careers) |?|
 | HackerOne | Security engineering | Remote, within about 50 miles of listed hubs | [Careers](https://www.hackerone.com/careers) | [Link!](https://jobs.ashbyhq.com/hackerone) |?|
-| Tines | Security operations and GRC | Remote in Ireland and the United States | [Careers](https://www.tines.com/careers/) | [Link!](https://www.tines.com/careers/) |?|
+| Tines | Security operations and GRC | Hybrid in Dublin and Boston; remote roles in the US, Canada, and Australia | [Careers](https://www.tines.com/careers/) | [Link!](https://www.tines.com/careers/) |?|
 
 Places to find remote job postings: 
 * [remoteok.io](https://remoteok.io/remote-infosec-jobs)
