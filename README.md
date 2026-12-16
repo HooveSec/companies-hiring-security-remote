@@ -65,7 +65,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | LinkedIn | Security | Hybrid, or remote in the US for some roles | [Staff Information Security Engineer, Detection Engineering](https://jobs.smartrecruiters.com/LinkedIn3/744000146235269-staff-information-security-engineer-detection-engineering) | [Link!](https://careers.linkedin.com/) |?|
 | Kaspersky | ?| Remote | [Link!](https://www.kaspersky.com/about/careers) | [Link!](https://careers.kaspersky.com) |?|
 | Material Security | All | Full Remote | [Link!](https://material.security/careers#available) | [Link!](https://material.security/careers#available) | No |
-| Mozilla | All| Full remote depending on the position | [Link!](https://careers.mozilla.org/) | [Link!](https://careers.mozilla.org/) |?|
+| Mozilla | All| Full remote depending on the position | [Link!](https://www.mozilla.org/en-US/careers/listings/) | [Link!](https://www.mozilla.org/en-US/careers/listings/) |?|
 | Microsoft | PM| Remote US | [Search for State: Other!](https://careers.microsoft.com/) | [Link!](https://careers.microsoft.com/) |?|
 | Mandiant(Google) | Some| Remote | Search for Mandiant, IE: "Red Team Consultant, Mandiant, Google Cloud" | [Link!](https://www.google.com/about/careers/applications/jobs/results/) |?|
 | Major League Baseball | ?| ? | [Link!](https://malicious.link/post/2019/2019-bhdcbslv-hiring-list/) | [Link!](https://www.mlb.com/careers) |?|
