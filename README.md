@@ -34,7 +34,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Coalfire Labs	 | ?| Full remote / Remote US | [Link!](https://coalfire.com/about/careers) | [Link!](https://coalfire.com/about/careers) |?|
 |Corelight| Multiple | Full Remote | [Corelight Career Page](https://corelight.com/company/careers/) | [Link!](https://corelight.com/company/careers/) | ? |
 |Cybereason| Multiple | US Remote | [Link!](https://jobs.cybereason.com/) | [Link!](https://jobs.cybereason.com/) | ? |
-| Datadog |  Some| Full remote |  | [Link!](https://careers.datadoghq.com/remote/) |?|
+| Datadog |  Some| Remote, hybrid, or office | [Careers](https://careers.datadoghq.com/) | [Link!](https://careers.datadoghq.com/remote/) |?|
 | DataDome |  Some| Full remote (Based in France mainly, some in US) |  | [Link!](https://www.welcometothejungle.com/en/companies/datadome/jobs) |?|
 | DCSO |  All| Mobile work (self-determined place and time) |  | [Link!](https://dcso.de/de/talente/) |?|
 | Deutsche Bahn / Systel | Some | Full remote (mostly Germany)| At a job posting|[Link!](https://db.jobs/de-de)|?|
