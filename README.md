@@ -93,7 +93,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Wikimedia Foundation | | Full remote | [Link!](https://wikimediafoundation.org/jobs/) | [Link!](https://wikimediafoundation.org/jobs/) |?|
 | Zero Day | Automotive Security | Germany, remote when the project allows | [Linux Security Engineer](https://www.zer0-day.de/project/linux-security-engineers/) | [Link!](https://www.zer0-day.de/projects/) | Case by Case decision |
 | Arctic Wolf | Detection and incident response | Remote in the UK, the US, and Germany | [Careers](https://arcticwolf.com/company/careers/) | [Link!](https://arcticwolf.wd1.myworkdayjobs.com/en-US/External) |?|
-| Endor Labs | AppSec and supply-chain security | Remote US | [Careers](https://www.endorlabs.com/careers) | [Link!](https://job-boards.greenhouse.io/endorlabs/jobs/4745281005) |?|
+| Endor Labs | AppSec and supply-chain security | Remote US | [Careers](https://www.endorlabs.com/careers) | [Link!](https://job-boards.greenhouse.io/endorlabs) |?|
 | Expel | Detection and response | Remote | [Careers](https://expel.com/about/careers/) | [Link!](https://expel.com/about/careers/) |?|
 | GreyNoise | Threat research | Full remote within the US | [Careers](https://www.greynoise.io/careers) | [Link!](https://www.greynoise.io/careers) |?|
 | HackerOne | Security engineering | Remote, within about 50 miles of listed hubs | [Careers](https://www.hackerone.com/careers) | [Link!](https://jobs.ashbyhq.com/hackerone) |?|
