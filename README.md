@@ -33,7 +33,6 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Crowdstrike | Engineering, Intelligence, Information Technology, Legal, Professional Services, R&D | Full remote / Remote US | [Link!](https://www.crowdstrike.com/en-us/careers/) | [Link!](https://www.crowdstrike.com/en-us/careers/) |?|
 | Coalfire Labs	 | ?| Full remote / Remote US | [Link!](https://coalfire.com/about/careers) | [Link!](https://coalfire.com/about/careers) |?|
 |Corelight| Multiple | Full Remote | [Corelight Career Page](https://corelight.com/company/careers/) | [Link!](https://corelight.com/company/careers/) | ? |
-|Cybereason| Multiple | US Remote | [Link!](https://jobs.cybereason.com/) | [Link!](https://jobs.cybereason.com/) | ? |
 | Datadog |  Some| Remote, hybrid, or office | [Careers](https://careers.datadoghq.com/) | [Link!](https://careers.datadoghq.com/remote/) |?|
 | DataDome |  Some| Full remote (Based in France mainly, some in US) |  | [Link!](https://www.welcometothejungle.com/en/companies/datadome/jobs) |?|
 | DCSO |  All| Mobile work (self-determined place and time) |  | [Link!](https://dcso.de/de/talente/) |?|
