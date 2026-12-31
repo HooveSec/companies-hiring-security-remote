@@ -56,7 +56,7 @@ Company |  Areas hiring remote| Full remote / Regional remote | Source | Job Pos
 | Human Rights Watch | Some| Full remote | [Link!](https://www.hrw.org/careers) | [Link!](https://www.hrw.org/careers) |?|
 | Human Security | Detection | Hybrid (New York) | [Jobs](https://jobs.ashbyhq.com/HUMAN) | [Link!](https://jobs.ashbyhq.com/HUMAN) |?|
 | ImmersiveLabs | Some| Full remote | [Link!](https://twitter.com/KevTheHermit/status/1128290827833311232) | [Link!](https://www.immersivelabs.com/company/careers) |?|
-| Intel | Some| Depending on the position | Job posting | [Link!](https://jobs.intel.com/) |?|
+| Intel | Some| Depending on the position | Job posting | [Link!](https://intel.wd1.myworkdayjobs.com/en-US/External) |?|
 | Kraken |Most Roles|Full remote  | [Career Page](https://www.kraken.com/careers) | [Link!](https://www.kraken.com/careers) |?|
 | Ledn | Some| Full remote | Job posting | [Link!](https://www.ledn.io/careers) |?|
 | ISRG / Let's Encrypt | All | All positions remote (US or Canada); none posted | [Careers](https://www.abetterinternet.org/careers/) | [Link!](https://www.abetterinternet.org/careers/) |?|
